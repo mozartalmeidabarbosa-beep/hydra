@@ -1,0 +1,14 @@
+{
+  "name": "Minha Fonte",
+  "version": 1,
+  "downloads": [
+    {
+      "title": "Exemplo de jogo",
+      "uris": [
+        "https://exemplo.com/arquivo.zip"
+      ],
+      "uploadDate": "2024-01-01",
+      "fileSize": "1 GB"
+    }
+  ]
+}
